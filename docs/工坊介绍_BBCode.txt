@@ -1,5 +1,8 @@
 [h1]节制天下兵马：无地头衔管理器[/h1]
 
+[b]当前公开版本 0.4.8[/b]　可给无头衔人物授衔，也可让无家族宾客建立商会。西缅建家后，游戏次日及重新读档均保留商会头衔与住所。新建佣兵团暂未开放。
+本次更新版本标识与说明。玩法脚本与 0.4.7-test8 一致，沿用该版本系列的实测记录。[url=https://github.com/apo-so/ck3-landless-title-manager/blob/v0.4.8/docs/tests/0.4.7-test8/README.md]查看实机记录[/url]
+
 右键人物，在「领地」分栏选[b]「无地头衔管理（天下兵马）」[/b]。你可以为自己或他人创立头衔，也能编辑已有的有地或无地头衔，调整法理、迁移住所、授予或剥夺头衔。
 
 [h2]更新公告｜2026年11月21日[/h2]
@@ -70,4 +73,4 @@
 
 [url=https://steamcommunity.com/profiles/76561198854290129/myworkshopfiles/?appid=1158310]我的 CK3 自制 Mod[/url]　·　[url=https://github.com/apo-so/ck3-landless-title-manager]无地头衔管理器 GitHub[/url]
 
-[b]版本 0.4.7-test8（测试版）｜CK3 1.21.0.3｜简体中文[/b]
+[b]版本 0.4.8｜CK3 1.21.0.3｜简体中文[/b]

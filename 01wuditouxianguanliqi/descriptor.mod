@@ -1,4 +1,4 @@
-version="0.4.7-test8"
+version="0.4.8"
 name="节制天下兵马：无地头衔管理器"
 tags={
 	"Gameplay"

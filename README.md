@@ -1,5 +1,9 @@
 # 节制天下兵马：无地头衔管理器
 
+**当前公开版本 0.4.8。可给无头衔人物授衔，也可让无家族宾客建立商会。西缅建家后，游戏次日及重新读档均保留商会头衔与住所。新建佣兵团暂未开放。**
+
+本次更新版本标识与说明。玩法脚本与 0.4.7-test8 一致，沿用该版本系列的实测记录。 [实机截图和核对数据](docs/tests/0.4.7-test8/README.md) · [下载 0.4.8](https://github.com/apo-so/ck3-landless-title-manager/releases/tag/v0.4.8)
+
 
 右键人物，在「领地」分栏选**「无地头衔管理（天下兵马）」**。你可以为自己或他人创立头衔，也能编辑已有的有地或无地头衔，调整法理、迁移住所、授予或剥夺头衔。
 
@@ -75,11 +79,11 @@
 
 [我的 CK3 自制 Mod](https://steamcommunity.com/profiles/76561198854290129/myworkshopfiles/?appid=1158310)　·　[无地头衔管理器 GitHub](https://github.com/apo-so/ck3-landless-title-manager)
 
-**版本 0.4.7-test8（测试版）｜CK3 1.21.0.3｜简体中文**
+**版本 0.4.8｜CK3 1.21.0.3｜简体中文**
 
 ## 下载与安装
 
-[下载 test8 安装包](https://github.com/apo-so/ck3-landless-title-manager/releases/tag/v0.4.7-test8)，将压缩包内的模组文件夹和同名 .mod 文件解压到 CK3 用户目录的 mod 文件夹，在启动器启用后完整启动游戏。
+[下载 0.4.8 安装包](https://github.com/apo-so/ck3-landless-title-manager/releases/tag/v0.4.8)，将压缩包内的模组文件夹和同名 .mod 文件解压到 CK3 用户目录的 mod 文件夹，在启动器启用后完整启动游戏。
 
 ## 礼节关系实机截图
 
