@@ -1,0 +1,73 @@
+{
+  "source_file": "independent-save-read.json",
+  "source_sha256": "bcf4c57ff7f71812c4d0c12a83f6dbc3de3e221bc94590aac909f4111f755642",
+  "character_id": "57579",
+  "stages": {
+    "PRE": {
+      "name": "Shimon",
+      "house": null,
+      "gov": null,
+      "domain": [],
+      "location": null,
+      "birth": "1032.6.10",
+      "traits": "66 76 51 8 42"
+    },
+    "AFTER": {
+      "name": "Shimon",
+      "house": "15678",
+      "gov": "merchant_government",
+      "domain": [
+        "20400"
+      ],
+      "location": null,
+      "birth": "1032.6.10",
+      "traits": "66 76 51 8 42 309",
+      "title_holder": "57579",
+      "dwelling": [
+        "2112",
+        "merchant_company"
+      ]
+    },
+    "DAY": {
+      "name": "Shimon",
+      "house": "15678",
+      "gov": "merchant_government",
+      "domain": [
+        "20400"
+      ],
+      "location": null,
+      "birth": "1032.6.10",
+      "traits": "66 76 51 8 42 309",
+      "title_holder": "57579",
+      "dwelling": [
+        "2112",
+        "merchant_company"
+      ]
+    },
+    "RELOAD": {
+      "name": "Shimon",
+      "house": "15678",
+      "gov": "merchant_government",
+      "domain": [
+        "20400"
+      ],
+      "location": null,
+      "birth": "1032.6.10",
+      "traits": "66 76 51 8 42 309",
+      "title_holder": "57579",
+      "dwelling": [
+        "2112",
+        "merchant_company"
+      ]
+    },
+    "RESTORED": {
+      "name": "Shimon",
+      "house": null,
+      "gov": null,
+      "domain": [],
+      "location": null,
+      "birth": "1032.6.10",
+      "traits": "66 76 51 8 42"
+    }
+  }
+}

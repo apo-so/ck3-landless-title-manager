@@ -1,0 +1,166 @@
+[
+  {
+    "source_file": "R37_MA_RIGHT_MARKED.json",
+    "source_sha256": "16e6417dada1adcada18568784cfb1f052e999a82c701e5d76320416f495f9f1",
+    "stage": "MARKED",
+    "date": "1066.9.18",
+    "save_sha256": "462a625827a19e112f0d9180e5d788aa331268151d848d8e6de40b0d5be7a8f5",
+    "id": "77195",
+    "name": "Alamanno",
+    "government": null,
+    "domain": [],
+    "titles": {}
+  },
+  {
+    "source_file": "R37_MA_RIGHT_POST.json",
+    "source_sha256": "988ebbede8f92c3ef0c7b9de20e18cb478a857c9140fe3b113815aa2c6361654",
+    "stage": "POST",
+    "date": "1066.9.18",
+    "save_sha256": "334ad48858f86e501b06a03d51478b3aa2c45dbfb78dce4b0a5c9775aa19783d",
+    "id": "77195",
+    "name": "Alamanno",
+    "government": "ecclesiastical_government",
+    "domain": [
+      "2500",
+      "2501",
+      "2502"
+    ],
+    "titles": {
+      "2501": {
+        "type": "title_type_default_static",
+        "holder": "77195",
+        "liege": "2500",
+        "key": "b_parma"
+      },
+      "2502": {
+        "type": "title_type_default_static",
+        "holder": "77195",
+        "liege": "2500",
+        "key": "b_bobbio"
+      },
+      "2500": {
+        "type": "title_type_default_static",
+        "holder": "77195",
+        "liege": "202",
+        "key": "c_parma"
+      }
+    }
+  },
+  {
+    "source_file": "R37_MA_RIGHT_DAY.json",
+    "source_sha256": "a1a0b90710ab893a54df25b4646516fa25eac046eb4c8b56cdfe3d39c189a459",
+    "stage": "DAY",
+    "date": "1066.9.19",
+    "save_sha256": "f3f6ef1f957cebb108320e81a6a80ea43d671575d4c198cc81b55e8674343d61",
+    "id": "77195",
+    "name": "Alamanno",
+    "government": "ecclesiastical_government",
+    "domain": [
+      "2500",
+      "2501",
+      "2502"
+    ],
+    "titles": {
+      "2502": {
+        "type": "title_type_default_static",
+        "holder": "77195",
+        "liege": "2500",
+        "key": "b_bobbio"
+      },
+      "2501": {
+        "type": "title_type_default_static",
+        "holder": "77195",
+        "liege": "2500",
+        "key": "b_parma"
+      },
+      "2500": {
+        "type": "title_type_default_static",
+        "holder": "77195",
+        "liege": "202",
+        "key": "c_parma"
+      }
+    }
+  },
+  {
+    "source_file": "R37_MA_GRANT_PRE.json",
+    "source_sha256": "d83bb17a8e2627c2f777cdcb386067a1fd12d9993e4288a822c35516aea1c428",
+    "stage": "PRE",
+    "date": "1066.9.17",
+    "save_sha256": "23023d73f5749164fcb1400f7e2b5a925cf269561d465517d76b79ae15721b13",
+    "id": "77188",
+    "name": "Albano",
+    "government": null,
+    "domain": [],
+    "titles": {}
+  },
+  {
+    "source_file": "R37_MA_GRANT_POST.json",
+    "source_sha256": "df3829367e1486dda27b1267ac12a45abd6a4c2de327f92d9273bc2078702926",
+    "stage": "POST",
+    "date": "1066.9.17",
+    "save_sha256": "86ef486e2be04959134e4216ed6e5d1299b95591856c2f282710f7debe38876a",
+    "id": "77188",
+    "name": "Albano",
+    "government": "republic_government",
+    "domain": [
+      "2510",
+      "20403",
+      "2511"
+    ],
+    "titles": {
+      "2510": {
+        "type": "title_type_default_static",
+        "holder": "77188",
+        "liege": "2387",
+        "key": "c_pisa"
+      },
+      "2511": {
+        "type": "title_type_default_static",
+        "holder": "77188",
+        "liege": "2510",
+        "key": "b_pisa"
+      },
+      "20403": {
+        "type": "title_type_merchant_family",
+        "holder": "77188",
+        "liege": "2387",
+        "key": "x_c_merchant_709"
+      }
+    }
+  },
+  {
+    "source_file": "R37_MA_GRANT_DAY.json",
+    "source_sha256": "2cb82834f729f5b168500e50948334394c0e7bceb5226e6df29bf8982f813553",
+    "stage": "DAY",
+    "date": "1066.9.18",
+    "save_sha256": "a6c9d9b05032e2fa52ea18e0532bf27d2221c139b0b0a6cedc0980895234398c",
+    "id": "77188",
+    "name": "Albano",
+    "government": "republic_government",
+    "domain": [
+      "2510",
+      "20403",
+      "2511"
+    ],
+    "titles": {
+      "2511": {
+        "type": "title_type_default_static",
+        "holder": "77188",
+        "liege": "2510",
+        "key": "b_pisa"
+      },
+      "20403": {
+        "type": "title_type_merchant_family",
+        "holder": "77188",
+        "liege": "2387",
+        "key": "x_c_merchant_709"
+      },
+      "2510": {
+        "type": "title_type_default_static",
+        "holder": "77188",
+        "liege": "2387",
+        "key": "c_pisa"
+      }
+    }
+  }
+]

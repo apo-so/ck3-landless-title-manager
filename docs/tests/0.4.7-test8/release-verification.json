@@ -1,0 +1,24 @@
+{
+  "github": {
+    "source_file": "download-receipt.json",
+    "source_sha256": "2a817e0968b1fcde68a55a5798380a69516f12e742f5f17164f786552a28d4d4",
+    "at": "2026-11-21T11:03:11.162298+08:00",
+    "assets": [
+      {
+        "name": "01wuditouxianguanliqi-v0.4.7-test8-CK3-1.21.0.3.zip",
+        "sha256": "579d4d999927dd391ecb12cf5f9119b8d523d192e8148a09ffdbcafa7335ce2e"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "sha256": "b4665945d2226a295a04092e23c343a74145aeae47b532e3ab1cea7707f7734d"
+      }
+    ]
+  },
+  "steam": {
+    "source_file": "steam-download.json",
+    "source_sha256": "84d367683470de59214185ff570fd450c04c95f4eef5a87b796199384490cf26",
+    "item": 3834443256,
+    "at": "2026-11-21T21:29:02.499307+08:00",
+    "count": 160
+  }
+}

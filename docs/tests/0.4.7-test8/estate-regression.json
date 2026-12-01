@@ -1,0 +1,120 @@
+[
+  {
+    "source_file": "R38_DETAIL.json",
+    "source_sha256": "7ce9a39c3c63761fa63790c8c55a2cbe566e22acd5ba117296dc113fd281fe92",
+    "save_sha256": "5763dd370b3c3e6aa9825240806f584177fdcd0cddd992fe9cc72f0ca40c9c72",
+    "date": "1066.9.18",
+    "people": {
+      "member_estate": {
+        "id": "77186",
+        "noble": "20407",
+        "homes": {}
+      }
+    }
+  },
+  {
+    "source_file": "R38_FINAL_SAMPLES.json",
+    "source_sha256": "783ca465c1b6e953cd657bdd8160dc78daff9f11b25751deb50e1868ca205e3a",
+    "save_sha256": "61d72ce7b2d98cd8052b635b744cfed99a28a9b81dee44d651439a1be2e252a2",
+    "date": "1066.9.18",
+    "people": {
+      "wander_estate": {
+        "id": "77357",
+        "noble": "20433",
+        "homes": {
+          "2138": {
+            "type": "estate",
+            "title": "20433",
+            "buildings": [
+              "estate_main_01"
+            ],
+            "hash": "0e7fc1ea79d9971ad7b6c3181c5b3b9c58e7d4b23553f9ba6d212b6ace0a2d31"
+          }
+        }
+      },
+      "wander_east": {
+        "id": "77364",
+        "noble": "20434",
+        "homes": {
+          "2139": {
+            "type": "east_asian_estate",
+            "title": "20434",
+            "buildings": [
+              "east_asian_estate_main_01"
+            ],
+            "hash": "0c71ba84ac83a5456facddc3e5358b985a19ed036c0c0520c1a6cbc9760ff5d6"
+          }
+        }
+      },
+      "wander_japan": {
+        "id": "77371",
+        "noble": "20435",
+        "homes": {
+          "2140": {
+            "type": "japanese_manor",
+            "title": "20435",
+            "buildings": [
+              "japanese_manor_main_01"
+            ],
+            "hash": "5b9c4b569e5a50cba15f3abd34c4f98d7ee569e53b4a0df9c0ed5ab727c0b853"
+          }
+        }
+      }
+    }
+  },
+  {
+    "source_file": "R38_ROUNDTRIP.json",
+    "source_sha256": "1aaf1091d1f35e2943d35c6b65cc5c093e5d3e2dd7ba4c5420e55c35a196ba0c",
+    "save_sha256": "72b136f541168124e64858482bdeadd89c5eb8c047ef58d3b455e6504b7ff547",
+    "date": "1066.9.19",
+    "people": {
+      "member_estate": {
+        "id": "77186",
+        "noble": "20407",
+        "homes": {}
+      },
+      "wander_estate": {
+        "id": "77357",
+        "noble": "20433",
+        "homes": {
+          "2138": {
+            "type": "estate",
+            "title": "20433",
+            "buildings": [
+              "estate_main_01"
+            ],
+            "hash": "0e7fc1ea79d9971ad7b6c3181c5b3b9c58e7d4b23553f9ba6d212b6ace0a2d31"
+          }
+        }
+      },
+      "wander_east": {
+        "id": "77364",
+        "noble": "20434",
+        "homes": {
+          "2139": {
+            "type": "east_asian_estate",
+            "title": "20434",
+            "buildings": [
+              "east_asian_estate_main_01"
+            ],
+            "hash": "0c71ba84ac83a5456facddc3e5358b985a19ed036c0c0520c1a6cbc9760ff5d6"
+          }
+        }
+      },
+      "wander_japan": {
+        "id": "77371",
+        "noble": "20435",
+        "homes": {
+          "2140": {
+            "type": "japanese_manor",
+            "title": "20435",
+            "buildings": [
+              "japanese_manor_main_01"
+            ],
+            "hash": "5b9c4b569e5a50cba15f3abd34c4f98d7ee569e53b4a0df9c0ed5ab727c0b853"
+          }
+        }
+      }
+    }
+  }
+]
